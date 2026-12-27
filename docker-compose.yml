@@ -1,0 +1,10 @@
+services:
+  khoj:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["records:/data"]
+    environment:
+      DATABASE_URL: sqlite:////data/app.db
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-}
+volumes:
+  records:

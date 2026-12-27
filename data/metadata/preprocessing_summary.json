@@ -1,0 +1,94 @@
+{
+  "raw_rows": 49697,
+  "summary_rows_excluded": 41,
+  "missing_counts": 135,
+  "invalid_rows": 13253,
+  "duplicate_files_skipped": 1,
+  "duplicate_rows_removed": 1269,
+  "processed_rows": {
+    "karnataka_monthly_crime_reviews": 29317,
+    "karnataka_district_ncrb_2022": 12958,
+    "karnataka_district_historical_ipc": 3096,
+    "total_combined": 45371
+  },
+  "total_reported_crime_counts": {
+    "karnataka_monthly_crime_reviews": 751531,
+    "karnataka_district_ncrb_2022": 106443,
+    "karnataka_district_historical_ipc": 190524
+  },
+  "years_covered": [
+    2014,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "districts": [
+    "Bagalkote",
+    "Ballari",
+    "Belagavi",
+    "Bengaluru Rural",
+    "Bengaluru Urban",
+    "Bidar",
+    "Chamarajanagara",
+    "Chikkaballapura",
+    "Chikkamagaluru",
+    "Chitradurga",
+    "Dakshina Kannada",
+    "Davanagere",
+    "Dharwad",
+    "Gadag",
+    "Hassan",
+    "Haveri",
+    "Kalaburagi",
+    "Karnataka Railways",
+    "Kodagu",
+    "Kolar",
+    "Koppal",
+    "Mandya",
+    "Mysuru",
+    "Raichur",
+    "Ramanagara",
+    "Shivamogga",
+    "Tumakuru",
+    "Udupi",
+    "Uttara Kannada",
+    "Vijayanagara",
+    "Vijayapura",
+    "Yadgir"
+  ],
+  "unmatched_with_geojson": [
+    "Karnataka Railways",
+    "Vijayanagara"
+  ],
+  "crime_categories": [
+    "Assault / Hurt",
+    "Attempt to Murder",
+    "Burglary",
+    "Crime Against Children",
+    "Crime Against Women",
+    "Cyber Crime",
+    "Dacoity",
+    "Death / Hurt by Negligence",
+    "Fraud & Economic Offences",
+    "Kidnapping & Abduction",
+    "Murder",
+    "Other IPC/BNS Offences",
+    "Riots & Public Order",
+    "Robbery",
+    "SC/ST Atrocities",
+    "Special & Local Laws (SLL)",
+    "Theft"
+  ],
+  "legal_codes": {
+    "IPC": 28354,
+    "SLL": 12431,
+    "IPC/BNS": 4586
+  },
+  "granularities": {
+    "state_monthly": 29317,
+    "district_annual": 16054
+  }
+}

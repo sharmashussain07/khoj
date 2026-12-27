@@ -1,0 +1,870 @@
+{
+  "downloaded_datasets_count": 84,
+  "failed_datasets_count": 0,
+  "total_download_size_bytes": 5943545,
+  "raw_rows": 49697,
+  "processed_rows": {
+    "karnataka_monthly_crime_reviews": 29317,
+    "karnataka_district_ncrb_2022": 12958,
+    "karnataka_district_historical_ipc": 3096,
+    "total_combined": 45371
+  },
+  "missing_values_by_column": {
+    "source_id": 0,
+    "year": 0,
+    "month": 16054,
+    "state": 0,
+    "district": 0,
+    "reporting_unit": 0,
+    "unit_type": 0,
+    "crime_category": 0,
+    "original_category": 0,
+    "legal_code": 0,
+    "crime_count": 0,
+    "data_granularity": 0,
+    "source_url": 0
+  },
+  "duplicate_files_skipped": 1,
+  "duplicate_rows_removed": 1269,
+  "invalid_rows": 13253,
+  "summary_rows_excluded": 41,
+  "district_count": 32,
+  "districts": [
+    "Bagalkote",
+    "Ballari",
+    "Belagavi",
+    "Bengaluru Rural",
+    "Bengaluru Urban",
+    "Bidar",
+    "Chamarajanagara",
+    "Chikkaballapura",
+    "Chikkamagaluru",
+    "Chitradurga",
+    "Dakshina Kannada",
+    "Davanagere",
+    "Dharwad",
+    "Gadag",
+    "Hassan",
+    "Haveri",
+    "Kalaburagi",
+    "Karnataka Railways",
+    "Kodagu",
+    "Kolar",
+    "Koppal",
+    "Mandya",
+    "Mysuru",
+    "Raichur",
+    "Ramanagara",
+    "Shivamogga",
+    "Tumakuru",
+    "Udupi",
+    "Uttara Kannada",
+    "Vijayanagara",
+    "Vijayapura",
+    "Yadgir"
+  ],
+  "crime_category_count": 17,
+  "crime_categories": [
+    "Assault / Hurt",
+    "Attempt to Murder",
+    "Burglary",
+    "Crime Against Children",
+    "Crime Against Women",
+    "Cyber Crime",
+    "Dacoity",
+    "Death / Hurt by Negligence",
+    "Fraud & Economic Offences",
+    "Kidnapping & Abduction",
+    "Murder",
+    "Other IPC/BNS Offences",
+    "Riots & Public Order",
+    "Robbery",
+    "SC/ST Atrocities",
+    "Special & Local Laws (SLL)",
+    "Theft"
+  ],
+  "years_covered": [
+    2014,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "total_reported_crime_counts": {
+    "karnataka_monthly_crime_reviews": 751531,
+    "karnataka_district_ncrb_2022": 106443,
+    "karnataka_district_historical_ipc": 190524
+  },
+  "legal_codes": {
+    "IPC": 28354,
+    "SLL": 12431,
+    "IPC/BNS": 4586
+  },
+  "limitations": [
+    "Karnataka Police monthly Crime Review CSVs (2021-2026) on karnataka.data.gov.in are state-level monthly aggregates (Statewide), not district-level.",
+    "District-level official open data in this pipeline comes from NCRB Crime in India 2022 (SLL, SC/ST, Juvenile tables) and historical NCRB IPC district records (2014).",
+    "data.opencity.in is protected by Cloudflare anti-bot challenge and was not scraped; equivalent Karnataka Police CSVs were retrieved from karnataka.data.gov.in.",
+    "India transitioned from IPC to Bharatiya Nyaya Sanhita (BNS) in July 2024; year-over-year comparisons across 2024 reflect legal classification changes as well as reported counts.",
+    "2026 Karnataka Crime Review covers January through October 2026 (partial year)."
+  ],
+  "sources": [
+    {
+      "source_id": "ka_ogd_2026_605427384",
+      "title": "CRIME REVIEW FOR THE MONTH OF OCTOBER 2026",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2026",
+      "year": "2026",
+      "size_bytes": 80956,
+      "sha256": "4868574121f16fd0e85c03e85953d952528857a0eed6cc4f9f41e82de8c13771",
+      "source_url": "https://www.data.gov.in/sites/default/files/605427384/Version_1/CRIME_REVIEW_FOR_THE_MONTH_OF_OCTOBER_2026_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2026_605380524",
+      "title": "CRIME REVIEW FOR THE MONTH OF SEPTEMBER 2026",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2026",
+      "year": "2026",
+      "size_bytes": 80968,
+      "sha256": "94a67e89ad60fef035466a842433d721a228f264c9d243ad7c1fd236d75873b6",
+      "source_url": "https://www.data.gov.in/sites/default/files/605380524/Version_1/CRIME_REVIEW_FOR_THE_MONTH_OF_SEPTEMBER_2026.csv"
+    },
+    {
+      "source_id": "ka_ogd_2026_605178998",
+      "title": "CRIME REVIEW FOR THE MONTH OF AUGUST 2026",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2026",
+      "year": "2026",
+      "size_bytes": 81449,
+      "sha256": "5ef7affd464093cc0155d0333461a68e31bd2d21995e2c9adbd076b54f02ee5a",
+      "source_url": "https://www.data.gov.in/sites/default/files/605178998/Version_1/CRIME_REVIEW_FOR_THE_MONTH_OF_AUGUST_2026.csv"
+    },
+    {
+      "source_id": "ka_ogd_2026_604962245",
+      "title": "CRIME REVEIW FOR THE MONTH OF JULY 2026",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2026",
+      "year": "2026",
+      "size_bytes": 79535,
+      "sha256": "b2baabe8086e35902ea447eb94fbbae86d2e58fc475b9566667d06c28b439ede",
+      "source_url": "https://www.data.gov.in/sites/default/files/604962245/Version_1/CRIME_REVIEW_FOR_THE_MONTH_OF_JULY_2026.csv"
+    },
+    {
+      "source_id": "ka_ogd_2026_604864692",
+      "title": "CRIME REVEIW FOR THE MONTH OF JUNE 2026",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2026",
+      "year": "2026",
+      "size_bytes": 80398,
+      "sha256": "c794dd77bb5a2af6dbacbd609a01b7906d9e8dc82bf8c0efaedb3a0a832acd77",
+      "source_url": "https://www.data.gov.in/sites/default/files/604864692/Version_1/CRIME_REVIEW_FOR_THE_MONTH_OF_JUNE_2026.csv"
+    },
+    {
+      "source_id": "ka_ogd_2026_604806633",
+      "title": "CRIME REVIEW FOR THE MONTH OF MAY 2026",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2026",
+      "year": "2026",
+      "size_bytes": 86328,
+      "sha256": "4a97f10be0a7c9db9d9bc6cb3c4f3f43b84492c5795a20b522a5f38a253fd8d2",
+      "source_url": "https://www.data.gov.in/sites/default/files/604806633/Version_1/CRIME_REVIEW_FOR_THE_MONTH_OF_MAY_2026.csv"
+    },
+    {
+      "source_id": "ka_ogd_2026_604754173",
+      "title": "CRIME REVEIW FOR THE MONTH OF APRIL 2026",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2026",
+      "year": "2026",
+      "size_bytes": 85253,
+      "sha256": "d4cf3391278f8d58ddc128cf3e0fa45e4aa555a2fc62f07cfdd74667bd0eac5b",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_APRIL_2026.csv"
+    },
+    {
+      "source_id": "ka_ogd_2026_604712807",
+      "title": "CRIME REVEIW FOR THE MONTH OF MARCH 2026",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2026",
+      "year": "2026",
+      "size_bytes": 85852,
+      "sha256": "9ec47482a964681b71e9cea5553d110e45793c7fcca4fcb97a1da22cb890c54c",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_MARCH_2026_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2026_604635093",
+      "title": "CRIME REVEIW FOR THE MONTH OF FEBRUARY 2026",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2026",
+      "year": "2026",
+      "size_bytes": 84831,
+      "sha256": "955e0813edad38c7fca5175c370404650a952250a26a146e3485b17eded47518",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_FEBRUARY_2026_12.csv"
+    },
+    {
+      "source_id": "ka_ogd_2026_604557911",
+      "title": "CRIME REVEIW FOR THE MONTH OF JANUARY 2026",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2026",
+      "year": "2026",
+      "size_bytes": 80292,
+      "sha256": "0c2123b38c10768d8ecbbb44e818c3595428c78d0edcbcdf73384a5b7fcd896b",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JANUARY_2026_0_5.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_604497863",
+      "title": "CRIME REVIEW FOR THE MONTH OF NOVEMBER 2025",
+      "catalog": "CRIME REVEIW FOR THE YEAR 2025",
+      "year": "2025",
+      "size_bytes": 86163,
+      "sha256": "07975773be3de812401715a35f8b84f90d1075f16618d97295f4e0a4f69475f4",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_NOVEMBER_2025_2.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_604476471",
+      "title": "CRIME REVEIW FOR THE MONTH OF DECEMBER 2025",
+      "catalog": "CRIME REVEIW FOR THE YEAR 2025",
+      "year": "2025",
+      "size_bytes": 85781,
+      "sha256": "bb25d3c4c7eb174a92148c856d3030b260b091ff86577a9a0004f5c11198bad1",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_DECEMBER_2025_9.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_604271942",
+      "title": "CRIME REVEIW FOR THE MONTH OF OCTOBER 2025",
+      "catalog": "CRIME REVEIW FOR THE YEAR 2025",
+      "year": "2025",
+      "size_bytes": 86295,
+      "sha256": "78c71ded7ae07e221437dce989b7ca6e1aee6218c987379a06aba0a280674821",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_OCTOBER_2025_1.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_604158791",
+      "title": "CRIME REVEIW FOR THE MONTH OF SEPTEMBER 2025",
+      "catalog": "CRIME REVEIW FOR THE YEAR 2025",
+      "year": "2025",
+      "size_bytes": 87137,
+      "sha256": "8035f7819c30197e87cc17228a33bc7f3b5b14ffdba5d7d54661e057e88fa628",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_SEPTEMBER_2025_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_604070350",
+      "title": "CRIME REVEIW FOR THE MONTH OF AUGUST 2025",
+      "catalog": "CRIME REVEIW FOR THE YEAR 2025",
+      "year": "2025",
+      "size_bytes": 84975,
+      "sha256": "05a7209a4f48f802342af3ca8affa6f7b4373accc7c9cfd39658f7af40c7c493",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_AUGUST_2025.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_604012121",
+      "title": "CRIME REVEIW FOR THE MONTH OF JULY 2025",
+      "catalog": "CRIME REVEIW FOR THE YEAR 2025",
+      "year": "2025",
+      "size_bytes": 84395,
+      "sha256": "2d61702e981e84fe8acf9df7c931f7d4b878fb2a5079860f4348de415b8037a7",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JULY_2025_0_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_603997171",
+      "title": "CRIME REVEIW FOR THE MONTH OF JULY 2025",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2025",
+      "size_bytes": 84395,
+      "sha256": "2d61702e981e84fe8acf9df7c931f7d4b878fb2a5079860f4348de415b8037a7",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JULY_2025_2.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_603916412",
+      "title": "CRIME REVEIW FOR THE MONTH OF JUNE 2025",
+      "catalog": "CRIME REVEIW FOR THE YEAR 2025",
+      "year": "2025",
+      "size_bytes": 84854,
+      "sha256": "70b1160c4c225b8cb831e7f08c0bba1671e7de3bd1586f3d0b07cbc8386624bd",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JUNE_2025.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_603850848",
+      "title": "CRIME REVEIW FOR THE MONTH OF MAY 2025",
+      "catalog": "CRIME REVEIW FOR THE YEAR 2025",
+      "year": "2025",
+      "size_bytes": 82619,
+      "sha256": "64f770a0d969b1f303ac9f12f48c5d7b13f147a51aafa835d4fbc20d6b0e1405",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_MAY_2025_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_603796083",
+      "title": "CRIME REVEIW FOR THE MONTH OF APRIL 2025",
+      "catalog": "CRIME REVEIW FOR THE YEAR 2025",
+      "year": "2025",
+      "size_bytes": 76762,
+      "sha256": "55d92746bc516ea6db5f21365152990eb87e207e65e93eb3d44e2a9d61e5563c",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_APRIL_2025.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_603763094",
+      "title": "CRIME REVEIW FOR THE MONTH OF MARCH 2025",
+      "catalog": "CRIME REVEIW FOR THE YEAR 2025",
+      "year": "2025",
+      "size_bytes": 81243,
+      "sha256": "dea962eb71a1d3a1359a9a37d476831e47fdf998a5e44eeb7c8a3549348e42a2",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_MARCH_2025_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_603643219",
+      "title": "CRIME REVEIW FOR THE MONTH OF FEBRUARY 2025",
+      "catalog": "CRIME REVEIW FOR THE YEAR 2025",
+      "year": "2025",
+      "size_bytes": 77820,
+      "sha256": "e1497a3b713a076706864f828d20831026714cbf44adf2a6985eac599ddb8d32",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_FEBRUARY_2025_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2025_603581951",
+      "title": "CRIME REVIEW FOR THE MONTH OF JANUARY 2025",
+      "catalog": "CRIME REVEIW FOR THE YEAR 2025",
+      "year": "2025",
+      "size_bytes": 76793,
+      "sha256": "390ff3d7c2e27583ab76fb0567d0d29256a99b63b754abb34cebd7c13817d53d",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JANUARY_2025.csv"
+    },
+    {
+      "source_id": "ka_ogd_2024_603551648",
+      "title": "CRIME REVEIW FOR THE MONTH OF DECEMBER 2024",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2024",
+      "size_bytes": 76577,
+      "sha256": "7c266887130e2d94e366ab365fc5372a4d3b4ad4cbf7a9e606d99da9da595e98",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_DECEMBER_2024.csv"
+    },
+    {
+      "source_id": "ka_ogd_2024_603461620",
+      "title": "CRIME_REVIEW_FOR_THE_MONTH_OF_NOVEMBER_2024",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2024",
+      "size_bytes": 71792,
+      "sha256": "322a899ba7e3ca1a4d7b4411bd8c331416d16a909e3f98650b20f54c15578c27",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_NOVEMBER_2024_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2024_603456143",
+      "title": "CRIME_REVIEW_FOR_THE_MONTH_OF_OCTOBER_2024",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2024",
+      "size_bytes": 66288,
+      "sha256": "a219f5654d8682859661e6f0b57838f892b7c29283701f21ad96d1cdd5eefcbe",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_OCTOBER_2024_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2024_603456105",
+      "title": "CRIME_REVIEW_FOR_THE_MONTH_OF_SEPTEMBER_2024",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2024",
+      "size_bytes": 70167,
+      "sha256": "e9bbf40296076b28763f5a3ab77ae2e8ead50cbd632de8540f80b5f2ffdbf9be",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_SEPTEMBER_2024_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2024_603329438",
+      "title": "CRIME REVIEW FOR THE MONTH OF AUGUST 2024",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2024",
+      "size_bytes": 63166,
+      "sha256": "76cff42932c4678e69cec8c2366b15b91258ec1f97c84a4da7d7a8f3863732c4",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_AUGUST_2024_1.csv"
+    },
+    {
+      "source_id": "ka_ogd_2024_603329428",
+      "title": "CRIME REVIEW FOR THE MONTH OF JULY 2024",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2024",
+      "size_bytes": 67623,
+      "sha256": "6853fb02b86a25facc453e2edd7f4e1fe28779538611e4422b9644c6aa698ffc",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JULY_2024_1.csv"
+    },
+    {
+      "source_id": "ka_ogd_2024_603264419",
+      "title": "CRIME REVIEW FOR THE MONTH OF JUNE 2024",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2024",
+      "size_bytes": 64539,
+      "sha256": "22e3ab7950725b9bd0a5dfc1e39000315828de5260d2866c8d70b08fae1fc4b3",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVEIW_FOR_THE_MONTH_OF_JUNE_2024.csv"
+    },
+    {
+      "source_id": "ka_ogd_2024_603264409",
+      "title": "CRIME REVIEW FOR THE MONTH OF MAY 2024",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2024",
+      "size_bytes": 68787,
+      "sha256": "b2f1809846bb5c633b12b1803e597a830570d1a594d61bd84f96225783e619a4",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_MAY_2024.csv"
+    },
+    {
+      "source_id": "ka_ogd_2024_603108308",
+      "title": "CRIME REVIEW FOR THE MONTH OF APRIL - 2024",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2024",
+      "size_bytes": 64556,
+      "sha256": "f319bd98d1e4cb6c733ba9764bf8abd5d6fc71da8c00d6e76b4134f097358e7c",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_APRIL_2024.csv"
+    },
+    {
+      "source_id": "ka_ogd_2024_603093019",
+      "title": "CRIME_REVIEW_FOR_THE_MONTH_OF_MARCH_2024",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2024",
+      "size_bytes": 62974,
+      "sha256": "395eab1d99fe597231136032be3476d920a37b297fddf80ab557133bf70fd28c",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_MARCH_2024.csv"
+    },
+    {
+      "source_id": "ka_ogd_2024_603093011",
+      "title": "CRIME_REVIEW_FOR_THE_MONTH_OF_FEBRUARY_2024",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2024",
+      "size_bytes": 63009,
+      "sha256": "82c18810c7bc7125811ce11b256b4a40d3cb085c896741b0125d4313e5dd5624",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_FEBRUARY_2024_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2024_603062320",
+      "title": "CRIME REVIEW FOR THE MONTH OF JANUARY - 2024",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2024",
+      "year": "2024",
+      "size_bytes": 63771,
+      "sha256": "b4367403bd8020e5f913877a481e93460b43578c9720db039e01e10832c53407",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JANUARY_2024.csv"
+    },
+    {
+      "source_id": "ka_ogd_2023_7832448",
+      "title": "CRIME REVIEW FOR THE MONTH OF OCTOBER 2023",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2023",
+      "year": "2023",
+      "size_bytes": 63348,
+      "sha256": "7fa7edeed6e6399c18ca0cf8de2be46df6bdb9b77bd365c381e9d77059f5d986",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_OCTOBER_2023_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2023_7770844",
+      "title": "CRIME REVIEW FOR THE MONTH OF SEPTEMBER 2023",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2023",
+      "year": "2023",
+      "size_bytes": 64423,
+      "sha256": "95d3bff1ca010e164b35aee3b2a2b3aeb0307e76d4d1b105e76d2ed9e812bced",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_SEPTEMBER.csv"
+    },
+    {
+      "source_id": "ka_ogd_2023_7769283",
+      "title": "CRIME REVIEW FOR THE MONTH OF AUGUST 2023",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2023",
+      "year": "2023",
+      "size_bytes": 63708,
+      "sha256": "0b2bfba6f04b6efb851385423e268f20f82651a56e53135769d5f07152df4f2d",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_AUGUST_2023.csv"
+    },
+    {
+      "source_id": "ka_ogd_2023_7654875",
+      "title": "CRIME REVIEW FOR THE MONTH OF JUNE 2023",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2023",
+      "year": "2023",
+      "size_bytes": 63112,
+      "sha256": "0f3c3507054b3f567789e36e793f3077e5d6de7fd2e04d319f473bcae8c1647d",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JUNE_2023.csv"
+    },
+    {
+      "source_id": "ka_ogd_2023_7615465",
+      "title": "CRIME REVIEW FOR THE MONTH OF MAY 2023",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2023",
+      "year": "2023",
+      "size_bytes": 62145,
+      "sha256": "ba739cd94844b9884f2bfd1ad34ac81fef06c52c2c0d2eb05c606621e51c20df",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_MAY_2023_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2023_7494991",
+      "title": "CRIME REVIEW FOR THE MONTH OF APRIL 2023",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2023",
+      "year": "2023",
+      "size_bytes": 63228,
+      "sha256": "625c15a940838b14ac89148ca0dd7961b07dbe469a1ad533aa9a364baa9a8af8",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_APRIL_2023.csv"
+    },
+    {
+      "source_id": "ka_ogd_2023_7464728",
+      "title": "CRIME REVEIW FOR THE MONTH OF MARCH 2023",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2023",
+      "year": "2023",
+      "size_bytes": 64151,
+      "sha256": "36e5975b14d45a86dbe9884ad9497259cd444d3b8c7795501762d0fa521e0dc3",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_MARCH_2023.csv"
+    },
+    {
+      "source_id": "ka_ogd_2023_7432562",
+      "title": "CRIME REVIEW FOR THE MONTH OF FEBRUARY 2023",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2023",
+      "year": "2023",
+      "size_bytes": 62806,
+      "sha256": "fbca0ceab0af51d290e82d1253a1361283f035a6d45d5d00149754854a63767f",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_FEBRUARY_2023_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2023_7408337",
+      "title": "CRIME REVIEW FOR THE MONTH OF JANUARY 2023",
+      "catalog": "CRIME REVIEW FOR THE YEAR 2023",
+      "year": "2023",
+      "size_bytes": 68564,
+      "sha256": "184af4fe1c86fdb93be368b0402b6974b08009fd5c1d4f17cdbc0674f672ac46",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JANUARY_2023.csv"
+    },
+    {
+      "source_id": "ka_ogd_2022_7363832",
+      "title": "CRIME REVIEW FOR THE MONTH OF DECEMBER 2022",
+      "catalog": "CRIME REVIEW REPORT 2022",
+      "year": "2022",
+      "size_bytes": 62676,
+      "sha256": "35d6b367b634df53976fc3a90bc9b9769e35818e523daa39284ba7c22993c1e3",
+      "source_url": "https://www.data.gov.in/sites/default/files/Crime_review_for_the_month_of_December_2022.csv"
+    },
+    {
+      "source_id": "ka_ogd_2022_7346349",
+      "title": "CRIME REVIEW FOR THE MONTH OF NOVEMBER - 2022",
+      "catalog": "CRIME REVIEW REPORT 2022",
+      "year": "2022",
+      "size_bytes": 62851,
+      "sha256": "cec72101f3f76cf5fdeafb2534cd883bd947f4b52ab96217faba52c0821e45fc",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_NOVEMBER_2022.csv"
+    },
+    {
+      "source_id": "ka_ogd_2022_7322137",
+      "title": "CRIME REVIEW FOR THE MONTH OF OCTOBER - 2022",
+      "catalog": "CRIME REVIEW REPORT 2022",
+      "year": "2022",
+      "size_bytes": 63156,
+      "sha256": "6b033bccfb20d3dd6a09a4ff20354df14faa85ce98b5ccae3dbb842bcfe95430",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_OCTOBER_2022.csv"
+    },
+    {
+      "source_id": "ka_ogd_2022_7285350",
+      "title": "CRIME REVEIW FOR THE MONTH OF SEPTEMBER 2022",
+      "catalog": "CRIME REVIEW REPORT 2022",
+      "year": "2022",
+      "size_bytes": 63165,
+      "sha256": "be05aeb413a4189aa39c724e0a3594810c22892c6c52b518578c15ce54fc0fd1",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_SEPTEMBER_2022.csv"
+    },
+    {
+      "source_id": "ka_ogd_2022_7251840",
+      "title": "CRIME REVIEW FOR THE MONTH OF AUGUST 2022",
+      "catalog": "CRIME REVIEW REPORT 2022",
+      "year": "2022",
+      "size_bytes": 63062,
+      "sha256": "216621a72b498b89506994b997158ffa55e360f332a04d465a1933c75bb703a9",
+      "source_url": "https://www.data.gov.in/sites/default/files/Crime_Review_for_the_month_of_August_2022.csv"
+    },
+    {
+      "source_id": "ka_ogd_2022_7216256",
+      "title": "CRIME REVIEW FOR THE MONTH OF JULY 2022",
+      "catalog": "CRIME REVIEW REPORT 2022",
+      "year": "2022",
+      "size_bytes": 64714,
+      "sha256": "4d680550ba13335834302257dc225ad9b75541d5756af1e9f1e4ba2a199199d3",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JULY_2022.csv"
+    },
+    {
+      "source_id": "ka_ogd_2022_7185860",
+      "title": "CRIME REVIEW FOR THE MONTH OF JUNE - 2022",
+      "catalog": "CRIME REVIEW REPORT 2022",
+      "year": "2022",
+      "size_bytes": 64437,
+      "sha256": "bf92ac9859d97f6e458aea37017a5d4999c50be989e3dad4b497dca67a3db066",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JUNE_2022.csv"
+    },
+    {
+      "source_id": "ka_ogd_2022_7166000",
+      "title": "Crime Review Report for the Month of May 2022",
+      "catalog": "CRIME REVIEW REPORT 2022",
+      "year": "2022",
+      "size_bytes": 60323,
+      "sha256": "215d0519a6ccae1dd0e5050f3bfde3509815da52fbe3c4ee339a6838e8447a05",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_MAY_2022_1.csv"
+    },
+    {
+      "source_id": "ka_ogd_2022_6923808",
+      "title": "CRIME REVIEW FOR THE MONTH OF APRIL 2022",
+      "catalog": "CRIME REVIEW REPORT 2022",
+      "year": "2022",
+      "size_bytes": 59923,
+      "sha256": "86e65957783ddabc88e81a755770121304ccd738b732ac3acc80d65e14f8ef4f",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_APRIL_2022.csv"
+    },
+    {
+      "source_id": "ka_ogd_2022_6922717",
+      "title": "CRIME REVIEW FOR THE MONTH OF MARCH 2022",
+      "catalog": "CRIME REVIEW REPORT 2022",
+      "year": "2022",
+      "size_bytes": 56446,
+      "sha256": "8a625815893c3ab06d8a240b2947aa65e769857fd1cbcb6793d40b59a916acc5",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_MARCH_2022_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2022_6921416",
+      "title": "CRIME REVIEW FOR THE MONTH OF FEBRUARY 2022",
+      "catalog": "CRIME REVIEW REPORT 2022",
+      "year": "2022",
+      "size_bytes": 56519,
+      "sha256": "a1a6da20d35dd8f9733e0db70f065a9a9fd69f14ddab230b00914b41111e8722",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_FEBRUARY_2022.csv"
+    },
+    {
+      "source_id": "ka_ogd_2022_6920957",
+      "title": "CRIME REVIEW FOR THE MONTH OF JANUARY 2022",
+      "catalog": "CRIME REVIEW REPORT 2022",
+      "year": "2022",
+      "size_bytes": 56831,
+      "sha256": "0c40c7c9e1b97cc8f038fdad763d5aae7dc81328bff2a239ffc904cfa5ef312f",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JANUARY_2022_1.csv"
+    },
+    {
+      "source_id": "ka_ogd_2021_6920954",
+      "title": "CRIME REVIEW FOR THE MONTH OF DECEMBER 2021",
+      "catalog": "CRIME REVIEW REPORT 2021",
+      "year": "2021",
+      "size_bytes": 57184,
+      "sha256": "1a3f9e798f1ad359c073d33c5872fce7ed0656e642794f48a3fd1b7c6634e966",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_DECEMBER_2021.csv"
+    },
+    {
+      "source_id": "ka_ogd_2021_6920950",
+      "title": "CRIME REVIEW FOR THE MONTH OF NOVEMBER 2021",
+      "catalog": "CRIME REVIEW REPORT 2021",
+      "year": "2021",
+      "size_bytes": 56639,
+      "sha256": "c34c343d861053ab910fdde51e6dc654335c9f6c8769612712b787f43881d254",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_NOVEMBER_2021.csv"
+    },
+    {
+      "source_id": "ka_ogd_2021_6920947",
+      "title": "CRIME REVIEW FOR THE MONTH OF SEPTEMBER 2021",
+      "catalog": "CRIME REVIEW REPORT 2021",
+      "year": "2021",
+      "size_bytes": 58662,
+      "sha256": "a44f4f965c49b5904ba34dd2b6339e628a6aded889e63bafd22bcde1acbc091e",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_SEPTEMBER_2021_1.csv"
+    },
+    {
+      "source_id": "ka_ogd_2021_6920944",
+      "title": "CRIME REVIEW FOR THE MONTH OF AUGUST 2021",
+      "catalog": "CRIME REVIEW REPORT 2021",
+      "year": "2021",
+      "size_bytes": 51870,
+      "sha256": "aef3089a74059f8c5bc05fcec2c08d634472966d9dffd7cc181a3dd7bf4e69f8",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_AUGUST_2021.csv"
+    },
+    {
+      "source_id": "ka_ogd_2021_6920941",
+      "title": "CRIME REVIEW FOR THE MONTH OF JULY 2021",
+      "catalog": "CRIME REVIEW REPORT 2021",
+      "year": "2021",
+      "size_bytes": 49924,
+      "sha256": "660dd286368f40b14f018953be8d9d4b45102add66c3dd9538c57b727b536e30",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JULY_2021_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2021_6903176",
+      "title": "CRIME REVIEW FOR THE MONTH OF JUNE 2021",
+      "catalog": "CRIME REVIEW REPORT 2021",
+      "year": "2021",
+      "size_bytes": 55458,
+      "sha256": "c381758f5802f5f80ecd7bc48ef7cb0e98ff8a1c9c0b3fdbdebbfbc90cd6b45a",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JUNE_2021_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2021_6903171",
+      "title": "CRIME REVIEW FOR THE MONTH OF MAY 2021",
+      "catalog": "CRIME REVIEW REPORT 2021",
+      "year": "2021",
+      "size_bytes": 55154,
+      "sha256": "0aea37254c5ab5a9d98aea7f6e73f40dd1a4d759a0818344f2e7539ff07fe259",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_MAY_2021_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2021_6903166",
+      "title": "CRIME REVIEW FOR THE MONTH OF APRIL 2021",
+      "catalog": "CRIME REVIEW REPORT 2021",
+      "year": "2021",
+      "size_bytes": 55038,
+      "sha256": "3a4252485d9339005a6a2a9f64833605ee5dfd661a5d99b174d7cadca778e099",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_APRIL_2021.CSV.csv"
+    },
+    {
+      "source_id": "ka_ogd_2021_6903164",
+      "title": "CRIME REVIEW FOR THE MONTH OF MARCH 2021",
+      "catalog": "CRIME REVIEW REPORT 2021",
+      "year": "2021",
+      "size_bytes": 55383,
+      "sha256": "7dc421e7bed17ad3b0a847800591b1a3af2ec713efa52d81067945db01e454b0",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_MARCH_2021_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2021_6903160",
+      "title": "CRIME REVIEW FOR THE MONTH OF JANUARY 2021",
+      "catalog": "CRIME REVIEW REPORT 2021",
+      "year": "2021",
+      "size_bytes": 54915,
+      "sha256": "444f714cc260ed5ca8e5e18e4ce0944d79d3d978dc5c8d90fbf7413f83f8b7ad",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_JANUARY_2021_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2021_6903156",
+      "title": "CRIME REVIEW FOR THE MONTH OF FEBRUARY 2021",
+      "catalog": "CRIME REVIEW REPORT 2021",
+      "year": "2021",
+      "size_bytes": 49920,
+      "sha256": "4481b74cbf9b168339f2308fe6f5bbdaad20e72620876b38eb167f13e98d4006",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_FEBRUARY_2021_0.csv"
+    },
+    {
+      "source_id": "ka_ogd_2021_6902844",
+      "title": "CRIME REVIEW REPORT OCTOBER 2021",
+      "catalog": "CRIME REVIEW REPORT 2021",
+      "year": "2021",
+      "size_bytes": 54841,
+      "sha256": "3147dd3727f1c331574748fea0b5adb1fc80fb392363a470ddf46aa8c26b78f5",
+      "source_url": "https://www.data.gov.in/sites/default/files/CRIME_REVIEW_FOR_THE_MONTH_OF_OCTOBER_2021.csv"
+    },
+    {
+      "source_id": "ncrb_2022_603005302",
+      "title": "State/UT-wise Number of Recidivism Among Persons Arrested under Indian Penal Code(IPC) during 2022",
+      "catalog": "Crime in India - 2022",
+      "year": "2022",
+      "size_bytes": 2378,
+      "sha256": "0d90ace45848c21130d9206e2b667d930c7688c03717ed2b960ad79c2767a85a",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_Table_19C.1.csv"
+    },
+    {
+      "source_id": "ncrb_2022_603005304",
+      "title": "State/UT-wise Value of Property Stolen and Recovered and Percentage Recovery from 2020 to 2022",
+      "catalog": "Crime in India - 2022",
+      "year": "2022",
+      "size_bytes": 2674,
+      "sha256": "432e1ffb728fa02ab90c64ce5727b421ca97aad58c3e9cecf0f9b7598aedc298",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_Table_20A.1.csv"
+    },
+    {
+      "source_id": "ncrb_2022_603005345",
+      "title": "State/UT-wise Details of Human Trafficking Cases under Indian Penal Code(IPC) during 2022",
+      "catalog": "Crime in India - 2022",
+      "year": "2022",
+      "size_bytes": 1773,
+      "sha256": "75769a5d7c7735fe0c57bc0893019f65f7231af1b3b49a0d520b5df0a84f1d5f",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_Table_14.1.csv"
+    },
+    {
+      "source_id": "ncrb_2022_603005355",
+      "title": "State/UT-wise Details of Missing and Traced Children (Below 18 Years) during 2022",
+      "catalog": "Crime in India - 2022",
+      "year": "2022",
+      "size_bytes": 5460,
+      "sha256": "d58b34742fd45360dd6e9f297cd566cd5acfc79cc98a37a8faa786d07592dd2d",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_Table_15.1.csv"
+    },
+    {
+      "source_id": "ncrb_2022_603005378",
+      "title": "State/UT-wise Details of Cases Registered by GRP under Indian Penal Code (IPC) and Special and Local Law (SLL) from 2020 to 2022",
+      "catalog": "Crime in India - 2022",
+      "year": "2022",
+      "size_bytes": 1020,
+      "sha256": "4dc73d217245fd2b3b1981b9fcadd794855dc679f80d96db3bf938761100c127",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_Table_12A.1.csv"
+    },
+    {
+      "source_id": "ncrb_2022_603005379",
+      "title": "State/UT-wise Details of Indian Penal Code (IPC) Crimes Reported by GRP during 2022",
+      "catalog": "Crime in India - 2022",
+      "year": "2022",
+      "size_bytes": 7617,
+      "sha256": "e5a4d10de52d71f87a39690acacedc4fbd2faba8622808ff1b02ee1ce0ae13e2",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_Table_12A.2.csv"
+    },
+    {
+      "source_id": "ncrb_2022_603005215",
+      "title": "District-wise Number of Special and Local Laws (SLL) Crimes during 2022",
+      "catalog": "Crime in India - 2022",
+      "year": "2022",
+      "size_bytes": 233220,
+      "sha256": "55cce732e9cd639073fed478b7d677a2a3b575fda5f2d90963df5f47c5af8657",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_District_Table_1.2.csv"
+    },
+    {
+      "source_id": "ncrb_2022_603005219",
+      "title": "District-wise Number of Crime against Scheduled Castes (SCs) during 2022",
+      "catalog": "Crime in India - 2022",
+      "year": "2022",
+      "size_bytes": 130739,
+      "sha256": "7d9007aec2f57cafa5ed720887045a2c55362e1d85d252db2184a4b627a3e24a",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_District_Table_1.5.csv"
+    },
+    {
+      "source_id": "ncrb_2022_603005220",
+      "title": "District-wise Number of Crime against Scheduled Tribes during 2022",
+      "catalog": "Crime in India - 2022",
+      "year": "2022",
+      "size_bytes": 127554,
+      "sha256": "60a039091a37766868478118eb1a572c9ba63ef4310459436d5904ceca2dcca8",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_District_Table_1.6.csv"
+    },
+    {
+      "source_id": "ncrb_2022_603005221",
+      "title": "District-wise Number of Indian Penal Code (IPC) Crime by Juveniles during 2022",
+      "catalog": "Crime in India - 2022",
+      "year": "2022",
+      "size_bytes": 320318,
+      "sha256": "095661e6a3f87df6853fe2464137647795eb29e5b354a3f2f52b9bdc3d9590ce",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_District_Table_1.7.csv"
+    },
+    {
+      "source_id": "ncrb_2022_603005222",
+      "title": "District-wise Number of Special and Local Laws (SLL) Crime by Juveniles during 2022",
+      "catalog": "Crime in India - 2022",
+      "year": "2022",
+      "size_bytes": 209372,
+      "sha256": "5cfbe52eb7479498e4cb2cec9aba2541e66772b3b2e1886123df8c17a291ab68",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_District_Table_1.8.csv"
+    },
+    {
+      "source_id": "ncrb_2023_604518365",
+      "title": "State/UT-wise Economic Offences and Loss of Property during 2023",
+      "catalog": "Crime in India - 2023",
+      "year": "2023",
+      "size_bytes": 12039,
+      "sha256": "43d2b29e025abbbd9149afad2baaed76e02e84419545266d94f60eafc9c4eea1",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_CII_2023_Table_18A.3_0.csv"
+    },
+    {
+      "source_id": "ncrb_2023_604518479",
+      "title": "State/UT-wise Crime Committed by Juveniles Children Indian Penal Code (IPC) Crimes and Special and Local Laws (SLL) from 2021 to 2023",
+      "catalog": "Crime in India - 2023",
+      "year": "2023",
+      "size_bytes": 1597,
+      "sha256": "92f703009fc2ba95f3c1a1eb1a27826ad178e060d880bd0e826137b327183ab4",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_CII_2023_Table_5A.1_0.csv"
+    },
+    {
+      "source_id": "ncrb_2023_604518559",
+      "title": "State/UT-wise/Age Group and Gender-wise Persons Arrested under Indian Penal Code (IPC) Crimes during 2023",
+      "catalog": "Crime in India - 2023",
+      "year": "2023",
+      "size_bytes": 5457,
+      "sha256": "b63c009a76a69c836597068cb0f01b870b83f1f38e648be0efe17c642837e18b",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_CII_2023_Table_19A.2_0.csv"
+    },
+    {
+      "source_id": "ncrb_2023_604518423",
+      "title": "Crime Head-wise and State/UT-wise Violent Crimes during 2023",
+      "catalog": "Crime in India - 2023",
+      "year": "2023",
+      "size_bytes": 3599,
+      "sha256": "d4dc0d7f5ca76012d1122078d81cf0122567a4a58e5b6e2712e504acb682535c",
+      "source_url": "https://www.data.gov.in/sites/default/files/NCRB_CII_2023_Table_1C.2_0.csv"
+    },
+    {
+      "source_id": "ncrb_historical_district_ipc",
+      "title": "Historical District-wise NCRB IPC Crimes (India)",
+      "catalog": "NCRB Historical District-wise Compilation",
+      "year": "2001-2014",
+      "size_bytes": 205809,
+      "sha256": "d30406c09b3d4187c53bc97eccc4273ede8f207c9641226d844b93fecccd2039",
+      "source_url": "https://raw.githubusercontent.com/navneet-nmk/Indian-Crime-Data/master/crime_data.csv"
+    }
+  ]
+}
