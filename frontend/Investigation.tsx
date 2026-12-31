@@ -41,6 +41,8 @@ export default function Investigation({
   const narrow = () => matchMedia("(max-width: 800px)").matches;
   const [left, A] = useState(!narrow()),
     [right, B] = useState(innerWidth >= 1100),
+    [sessions, setSessions] = useState<any[]>([]),
+    [sessionId, setSessionId] = useState<number | null>(null),
     [recent, R] = useState<any[]>([]),
     [turns, T] = useState<any[]>([]),
     [file, D] = useState<any>(),
@@ -58,18 +60,59 @@ export default function Investigation({
   const Speech =
     (window as any).SpeechRecognition ||
     (window as any).webkitSpeechRecognition;
-  const load = async () => {
-    const a = await api("chat/history");
-    R(a.reverse());
-    return a[0];
+  const load = async (sid: number | null = sessionId) => {
+    const [a, sess] = await Promise.all([
+      api("chat/history" + (sid ? "?session_id=" + sid : "")),
+      api("chat/sessions" + (finder ? "?q=" + encodeURIComponent(finder) : "")).catch(() => []),
+    ]);
+    setSessions(sess || []);
+    R([...a].reverse());
+    return a[a.length - 1];
   };
   useEffect(() => {
     load().catch((e) => E(e.message));
     return () => speech.current?.abort();
-  }, []);
+  }, [sessionId]);
   useEffect(() => {
     if (turns.length) bottom.current?.scrollIntoView({ block: "nearest" });
   }, [turns]);
+  async function newChat() {
+    try {
+      const s = await api("chat/sessions", { title: "New Investigation" });
+      setSessionId(s.id);
+      T([]);
+      F({ source: f.source });
+      W("");
+      D(null);
+      E("");
+      await load(s.id);
+    } catch (e: any) {
+      E(e.message);
+    }
+  }
+  async function renameChat(id: number, currentTitle: string) {
+    const title = prompt("Rename conversation:", currentTitle);
+    if (!title || !title.trim()) return;
+    await api("chat/sessions/" + id, { title: title.trim() }, "PUT");
+    await load(sessionId);
+  }
+  async function deleteChat(id: number) {
+    if (!confirm("Delete this conversation and its history?")) return;
+    await api("chat/sessions/" + id, undefined, "DELETE");
+    if (sessionId === id) {
+      setSessionId(null);
+      T([]);
+    }
+    await load(sessionId === id ? null : sessionId);
+  }
+  async function resetChat() {
+    if (sessionId) {
+      await api("chat/sessions/" + sessionId + "/reset", {});
+    }
+    T([]);
+    F({ source: f.source });
+    await load(sessionId);
+  }
   function start(x?) {
     T(x ? [x] : []);
     F(x?.filters || { source: f.source });
@@ -112,8 +155,9 @@ export default function Investigation({
       const reader = (
         await api("chat/stream", {
           text: question,
+          session_id: sessionId,
           filters: Object.fromEntries(Object.entries(f).filter(([, v]) => v)),
-          fresh: true,
+          fresh: sessionId == null,
         })
       )
         .pipeThrough(new TextDecoderStream())
@@ -125,9 +169,9 @@ export default function Investigation({
         text += value;
         T([...turns, { ...row, text }]);
       }
-      const result = await load();
+      const result = await load(sessionId);
       T([...turns, result]);
-      if (result.filters) F(result.filters);
+      if (result?.filters) F(result.filters);
     } catch (e) {
       E(e.message);
       T(turns);
@@ -227,7 +271,7 @@ export default function Investigation({
               </div>
             </div>
             <div className="railbody">
-              <button disabled={busy} className="new" onClick={() => start()}>
+              <button disabled={busy} className="new" onClick={newChat}>
                 <Plus size={17} />
                 New Investigation
               </button>
@@ -239,6 +283,32 @@ export default function Investigation({
                   onChange={(e) => H(e.target.value)}
                 />
               </label>
+              {sessions.length > 0 && (
+                <>
+                  <h4>Conversations</h4>
+                  <div className="recent">
+                    {sessions
+                      .filter((s) => s.title.toLowerCase().includes(finder.toLowerCase()))
+                      .map((s) => (
+                        <div key={s.id} className="flex items-center gap-1">
+                          <button
+                            style={{ flex: 1, fontWeight: sessionId === s.id ? 700 : 400 }}
+                            onClick={async () => {
+                              setSessionId(s.id);
+                              const hist = await api("chat/history?session_id=" + s.id);
+                              T(hist);
+                            }}
+                          >
+                            <MessageSquare size={14} />
+                            <span>{s.title}</span>
+                          </button>
+                          <button title="Rename" onClick={() => renameChat(s.id, s.title)}>✎</button>
+                          <button title="Delete" onClick={() => deleteChat(s.id)}>×</button>
+                        </div>
+                      ))}
+                  </div>
+                </>
+              )}
               <h4>Recent inquiries</h4>
               <div className="recent">
                 {matches.length ? (
@@ -362,6 +432,19 @@ export default function Investigation({
                             #{id}
                           </button>
                         ))}
+                        {x.actions?.map((act: any, ai: number) => (
+                          <button
+                            key={ai}
+                            onClick={() => {
+                              if (act.filters) F(act.filters);
+                              if (["map", "heatmap", "hotspots"].includes(act.type)) go(2);
+                              else if (act.type === "records") go(4);
+                              else if (act.type === "export") go(5);
+                            }}
+                          >
+                            {act.label}
+                          </button>
+                        ))}
                       </div>
                     </div>
                   </div>
@@ -449,15 +532,19 @@ export default function Investigation({
           )}
           {!!turns.length && (
             <div className="suggest">
-              {[
-                "Show reported theft statistics in Karnataka in 2025",
-                "Show the available crime categories",
-                "What is the source of these crime statistics?",
-              ].map((v) => (
+              {(turns[turns.length - 1]?.suggestions?.length
+                ? turns[turns.length - 1].suggestions
+                : [
+                    "Show reported theft statistics in Karnataka in 2025",
+                    "Show the available crime categories",
+                    "What is the source of these crime statistics?",
+                  ]
+              ).map((v: string) => (
                 <button key={v} disabled={busy} onClick={() => ask(v)}>
                   {v}
                 </button>
               ))}
+              <button type="button" onClick={resetChat}>Reset context</button>
             </div>
           )}
           <form

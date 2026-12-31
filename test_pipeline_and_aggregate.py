@@ -29,7 +29,13 @@ from scripts.preprocess_datasets import (
 )
 
 
+_ADMIN_CLIENT = None
+
+
 def _admin_client():
+    global _ADMIN_CLIENT
+    if _ADMIN_CLIENT is not None:
+        return _ADMIN_CLIENT
     c = TestClient(app)
     r = c.post(
         "/api/auth/register",
@@ -41,6 +47,7 @@ def _admin_client():
             json={"name": "root", "password": "temporary-test-only"},
         )
     c.headers["Authorization"] = "Bearer " + r.json()["token"]
+    _ADMIN_CLIENT = c
     return c
 
 

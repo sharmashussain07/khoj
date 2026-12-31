@@ -106,6 +106,89 @@ def available_categories(source_id: int) -> list[str]:
     return list(cats)
 
 
+def vocab(source_id: int) -> dict:
+    info = dataset_info(source_id)
+    dists = available_districts(source_id)
+    cat_list = available_categories(source_id)
+    if info["data_mode"] == "aggregate":
+        yrs = [
+            int(r["year"])
+            for r in rows(
+                select(aggregate_crimes.c.year)
+                .where(aggregate_crimes.c.dataset_id == source_id)
+                .distinct()
+                .order_by(aggregate_crimes.c.year)
+            )
+            if r["year"] is not None
+        ]
+        st_rows = rows(
+            select(aggregate_crimes.c.reporting_unit)
+            .where(aggregate_crimes.c.dataset_id == source_id, aggregate_crimes.c.reporting_unit != None)
+            .distinct()
+            .order_by(aggregate_crimes.c.reporting_unit)
+        )
+        stations = [r["reporting_unit"] for r in st_rows if r["reporting_unit"]]
+        combos = rows(
+            select(
+                aggregate_crimes.c.district,
+                aggregate_crimes.c.crime_category.label("category"),
+                func.sum(aggregate_crimes.c.crime_count).label("count"),
+            )
+            .where(aggregate_crimes.c.dataset_id == source_id)
+            .group_by(aggregate_crimes.c.district, aggregate_crimes.c.crime_category)
+            .order_by(desc("count"))
+            .limit(20)
+        )
+        date_range = {
+            "min": f"{min(yrs)}-01-01" if yrs else None,
+            "max": f"{max(yrs)}-12-31" if yrs else None,
+        }
+    else:
+        dr = rows(
+            select(func.min(cases.c.date).label("mn"), func.max(cases.c.date).label("mx"))
+            .where(cases.c.source == source_id)
+        )
+        mn = dr[0]["mn"] if dr else None
+        mx = dr[0]["mx"] if dr else None
+        date_range = {"min": mn, "max": mx}
+        yr_rows = rows(
+            select(func.substr(cases.c.date, 1, 4).label("y"))
+            .where(cases.c.source == source_id, cases.c.date != None)
+            .distinct()
+            .order_by("y")
+        )
+        yrs = [int(r["y"]) for r in yr_rows if r["y"] and str(r["y"]).isdigit()]
+        st_rows = rows(
+            select(cases.c.station)
+            .where(cases.c.source == source_id, cases.c.station != None)
+            .distinct()
+            .order_by(cases.c.station)
+        )
+        stations = [r["station"] for r in st_rows if r["station"]]
+        combos = rows(
+            select(
+                cases.c.district,
+                cases.c.category,
+                func.count().label("count"),
+            )
+            .where(cases.c.source == source_id)
+            .group_by(cases.c.district, cases.c.category)
+            .order_by(desc("count"))
+            .limit(20)
+        )
+    return {
+        "source": source_id,
+        "source_label": info["label"],
+        "data_mode": info["data_mode"],
+        "districts": dists,
+        "stations": stations,
+        "categories": cat_list,
+        "years": yrs,
+        "date_range": date_range,
+        "combinations": [dict(c) for c in combos],
+    }
+
+
 def ingest(raw, excel):
     if len(raw) > 4_000_000:
         raise ValueError()

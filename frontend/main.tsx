@@ -571,8 +571,32 @@ function App() {
     </>
   );
 }
+function Root() {
+  const [ready, setReady] = state(!!sessionStorage.jwt);
+  const [failed, setFailed] = state(false);
+  effect(() => {
+    if (sessionStorage.jwt) return;
+    fetch("/api/auth/auto", { method: "POST" })
+      .then((r) => {
+        if (!r.ok) throw Error("auto login unavailable");
+        return r.json();
+      })
+      .then((d) => {
+        sessionStorage.jwt = d.token;
+        setReady(true);
+      })
+      .catch(() => setFailed(true));
+  }, []);
+  if (ready) return <App />;
+  if (failed) return <Login />;
+  return (
+    <div style={{ display: "grid", placeItems: "center", minHeight: "100vh", opacity: 0.8 }}>
+      Opening Khoj workspace…
+    </div>
+  );
+}
 createRoot(document.getElementById("root")!).render(
   <MotionConfig reducedMotion="user">
-    {sessionStorage.jwt ? <App /> : <Login />}
+    <Root />
   </MotionConfig>,
 );

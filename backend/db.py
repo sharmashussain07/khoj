@@ -62,8 +62,18 @@ aggregate_crimes = table(
     s("data_granularity", index=True),
     s("source_url"),
 )
+chat_sessions = table(
+    "chat_sessions",
+    Column("owner", ForeignKey("users.id"), index=True),
+    s("title"),
+    s("created_at"),
+    s("updated_at"),
+)
 history = table(
-    "history", Column("owner", ForeignKey("users.id")), Column("data", JSON)
+    "history",
+    Column("owner", ForeignKey("users.id"), index=True),
+    Column("session_id", ForeignKey("chat_sessions.id"), nullable=True, index=True),
+    Column("data", JSON),
 )
 
 

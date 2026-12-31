@@ -1,0 +1,65 @@
+{
+  "random_seed": 42,
+  "clustering": {
+    "dbscan": {
+      "clusters": 2,
+      "noise_ratio": 0.0,
+      "silhouette": 0.3911,
+      "davies_bouldin": 0.6737,
+      "calinski_harabasz": 99.82,
+      "stability_ari": 1.0,
+      "latency_ms": 10.93,
+      "peak_memory_kb": 64.0
+    },
+    "hdbscan": {
+      "clusters": 2,
+      "noise_ratio": 0.0745,
+      "silhouette": 0.3832,
+      "davies_bouldin": 0.6694,
+      "calinski_harabasz": 85.58,
+      "stability_ari": 0.7538,
+      "latency_ms": 14.78,
+      "peak_memory_kb": 86.8
+    },
+    "kmeans": {
+      "clusters": 5,
+      "noise_ratio": 0.0,
+      "silhouette": 0.4796,
+      "davies_bouldin": 0.7239,
+      "calinski_harabasz": 322.84,
+      "stability_ari": 1.0,
+      "latency_ms": 65.84,
+      "peak_memory_kb": 34.8
+    }
+  },
+  "semantic_nlp": {
+    "backend": "tfidf-char-fallback",
+    "load_ms": 7.96,
+    "mean_query_latency_ms": 1.131,
+    "intent_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "precision_at_5": 0.28,
+    "recall_at_10": 0.5375,
+    "mrr": 1.0,
+    "accuracy_by_language": {
+      "en": 1.0,
+      "kn": 1.0,
+      "hi": 1.0
+    }
+  },
+  "anomaly_detection": {
+    "method": "Controlled anomaly injection (+5.5 sigma spikes, n=120, seed=42)",
+    "injected_anomalies": 5,
+    "detected_true_positives": 5,
+    "false_positives": 3,
+    "injection_recall": 1.0,
+    "injection_precision": 0.625,
+    "latency_ms": 2054.19,
+    "peak_memory_kb": 380.4
+  },
+  "limitations": [
+    "Clustering metrics are computed on the 3,764-record synthetic coordinate dataset (aggregate official datasets lack case-level coordinates).",
+    "Anomaly detection evaluation uses controlled spike injection because real-world ground-truth anomaly labels are not published.",
+    "Semantic NLP uses sentence-transformers/all-MiniLM-L6-v2 when available and degrades gracefully to TF-IDF character n-grams offline."
+  ]
+}

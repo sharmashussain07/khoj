@@ -1,0 +1,3 @@
+# Optional heavy ML dependencies for local transformer embeddings
+# Core application degrades gracefully to TF-IDF cosine similarity when omitted.
+sentence-transformers>=3.0
